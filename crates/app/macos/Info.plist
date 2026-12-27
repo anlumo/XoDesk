@@ -75,7 +75,7 @@
 		</dict>
 	</array>
 	<key>NSBluetoothAlwaysUsageDescription</key>
-	<string>XoDesk finds your Insta360 camera over Bluetooth, wakes it, pairs with it and sets up its Wi-Fi.</string>
+	<string>XoDesk finds your Insta360 camera over Bluetooth, pairs with it and switches its Wi-Fi on.</string>
 	<key>NSLocalNetworkUsageDescription</key>
 	<string>XoDesk talks to your Insta360 camera over its Wi-Fi network and streams to RTMP servers on your local network.</string>
 	<key>NSRemovableVolumesUsageDescription</key>
