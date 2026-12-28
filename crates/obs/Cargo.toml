@@ -8,9 +8,9 @@ edition.workspace = true
 license = "GPL-2.0-or-later"
 
 # Linux: libxodesk_obs.so, installed as xodesk-obs.so (OBS names a module after its file). macOS: libxodesk_obs.dylib,
-# which packaging/macos/obs-plugin.sh puts into xodesk-obs.plugin as Contents/MacOS/xodesk-obs. Windows: xodesk_obs.dll, installed as
-# xodesk-obs.dll. The rlib only makes
-# `cargo test` rebuild the library before tests/e2e.rs loads it into OBS.
+# which packaging/macos/obs-plugin.sh puts into xodesk-obs.plugin as Contents/MacOS/xodesk-obs. Windows:
+# xodesk_obs.dll, installed as xodesk-obs.dll. The rlib only makes `cargo test` rebuild the library before
+# tests/e2e.rs loads it into OBS.
 [lib]
 name = "xodesk_obs"
 crate-type = ["cdylib", "rlib"]
